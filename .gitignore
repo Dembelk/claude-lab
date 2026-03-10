@@ -1,0 +1,6 @@
+typescript/node_modules/
+python/.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+firebase-debug.log
